@@ -1,1 +1,1 @@
-![](         ProjetJAVA2018/ProjetAPP/doc/DiagrammeUMLPROJETJAVA.jpg       )
+![diagramme UML](https://github.com/darrylbilongo/ProjetJAVA2018/blob/master/ProjetAPP/doc/DiagrammeUMLPROJETJAVA.jpg?raw=true)
