@@ -1,5 +1,5 @@
-Auteurs
+Auteurs : 
 
-* # Manuelle Ndamtang
+* Manuelle Ndamtang
 
 * Darryl Bilongo
