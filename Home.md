@@ -6,3 +6,6 @@ Notre application propose une version du très populaire jeu télévisé "Motus"
 
 Pour jouer à notre jeu, le principe est simple. Les deux utilisateurs doivent être munis d'un pc hôte chacun pour établir la connexion réseau essentielle au jeu. La possibilité de jouer seul reste bien évidement une alternative.
 
+## Contraintes d'utilisation
+
+
