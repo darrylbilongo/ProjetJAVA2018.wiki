@@ -6,4 +6,5 @@ Auteurs :
 
 * Darryl Bilongo
 
-Pour plus d'informations sur le fonctionnement de l'application, cliquez [ici](https://github.com/darrylbilongo/ProjetJAVA2018/wiki/Usage)
+
+Pour plus d'informations sur le fonctionnement de l'application, cliquez [ici](https://github.com/darrylbilongo/ProjetJAVA2018/wiki/4.-Usage)
